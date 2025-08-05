@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<projectDescription>
+	<name>Postman_apis_unnati</name>
+	<comment></comment>
+	<projects>
+	</projects>
+	<buildSpec>
+	</buildSpec>
+	<natures>
+	</natures>
+	<linkedResources>
+		<link>
+			<name>Environment1.json</name>
+			<type>1</type>
+			<location>C:/Users/user/Documents/PostmanAutomation/Environment1.json</location>
+		</link>
+		<link>
+			<name>Unnati_Api_Teting1.json</name>
+			<type>1</type>
+			<location>C:/Users/user/Documents/PostmanAutomation/Unnati_Api_Teting1.json</location>
+		</link>
+	</linkedResources>
+</projectDescription>
